@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ROOT Learning Impact</title>
+<meta name="description" content="루트컨설팅 훈련성과 관리 웹앱의 시연용 프로토타입입니다. 모든 데이터는 가상입니다.">
+<meta property="og:title" content="ROOT Learning Impact | 훈련성과 관리 (시연용)">
+<meta property="og:description" content="교육 전부터 4주 후까지 훈련생의 변화를 관리하는 웹앱의 시연용 프로토타입입니다. 모든 데이터는 가상입니다.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="css/font.css">
+<link rel="stylesheet" href="css/app.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="demo" id="demoBar" hidden></div>
+<header class="site-header"><div class="wrap">
+  <a class="logo" href="#overview"><img src="assets/root-logo-color.png" alt="루트컨설팅" width="640" height="145"><span>훈련성과 관리</span></a>
+  <nav class="gnb" id="gnb" aria-label="주요 메뉴"></nav>
+  <a class="btn btn-line btn-sm home-link" data-homepage hidden href="#overview">홈페이지로</a>
+</div></header>
+<main><div class="wrap" id="app"><p class="muted">화면을 불러오는 중입니다.</p></div></main>
+<footer class="site-footer"><div class="wrap"><img src="assets/root-logo-white.png" alt="루트컨설팅" width="640" height="145"><div class="row"><p>2027 중소기업 인재 키움 플러스 훈련성과 관리<br>문의 <span id="ftTel"></span> · <span id="ftMail"></span></p><p><a data-homepage hidden href="#overview">인재키움 홈페이지로 돌아가기</a></p></div></div></footer>
+<div id="mcta"></div><div id="toast" role="status"></div><div id="tip"></div>
+<script src="js/config.js"></script>
+<script src="js/content.js"></script>
+<script src="js/core.js"></script>
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
